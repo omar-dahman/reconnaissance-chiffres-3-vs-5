@@ -27,10 +27,11 @@ On compare **dix classifieurs binaires** :
 
 - [`projet_MERR_3_vs_5.ipynb`](projet_MERR_3_vs_5.ipynb) : le code complet, avec les résultats et les figures.
 - [`rapport.pdf`](rapport.pdf) : le rapport de 5 pages.
+- `zip.train.gz` et `zip.test.gz` : les données (base USPS de chiffres manuscrits, 7 291 images d'apprentissage et 2 007 de test). Chaque ligne contient le chiffre puis les 256 pixels, entre −1 et +1.
 
 ## Lancer le notebook
 
-Il faut Python 3 avec `numpy`, `matplotlib` et `scikit-learn`, ainsi que les fichiers de données `zip.train` et `zip.test` (base USPS de chiffres manuscrits, compressés en `.gz` ou non) placés à côté du notebook. Ils ne sont pas inclus dans ce dépôt.
+Il faut Python 3 avec `numpy`, `matplotlib` et `scikit-learn`. Le notebook lit directement les fichiers `.gz` du dépôt, sans décompression.
 
 ```bash
 pip install numpy matplotlib scikit-learn jupyter
